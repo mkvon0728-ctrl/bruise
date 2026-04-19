@@ -2,7 +2,7 @@ import telebot
 from bot_logic import gen_pass
     # Замени 'TOKEN' на токен твоего бота
     # Этот токен ты получаешь от BotFather, чтобы бот мог работать
-bot = telebot.TeleBot("8675463775:AAEs_1LI-nfUj5bQof_Eh3pHgwB61pbhcCA")
+bot = telebot.TeleBot("")
 
 @bot.message_handler(commands=['start'])
 def send_welcome(message):
@@ -23,7 +23,6 @@ def echo_all(message):
 
     
     # Инициализация бота с использованием его токена
-bot = telebot.TeleBot("8675463775:AAEs_1LI-nfUj5bQof_Eh3pHgwB61pbhcCA")
 
     
     # Обработчик команды '/heh'
